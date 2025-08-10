@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>National Auto Protect - Coverage Plans</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header, footer { background: #003366; color: white; padding: 1em; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 900px; margin: auto; padding: 2em 1em; }
+    h2, h3 { color: #003366; }
+    .plan {
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      padding: 1em;
+      margin-bottom: 1.5em;
+      background: #f9f9f9;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .cta {
+      background: #0055aa;
+      color: white;
+      padding: 1em;
+      text-align: center;
+      margin-top: 2em;
+      border-radius: 5px;
+    }
+    .cta a {
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>National Auto Protect</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="plans.html">Coverage Plans</a>
+    <a href="faqs.html">FAQs</a>
+    <a href="quote.html">Get a Quote</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Coverage Plans</h2>
+  <p>Protection That Fits Your Needs</p>
+  <p>We offer multiple coverage plans to suit every vehicle and budget. Whether you want full bumper-to-bumper protection or focused powertrain coverage, National Auto Protect has you covered.</p>
+
+  <div class="plan">
+    <h3>Comprehensive Coverage</h3>
+    <p>Full protection for most vehicle components, including:</p>
+    <ul>
+      <li>Electrical Systems</li>
+      <li>Air Conditioning</li>
+      <li>Suspension</li>
+      <li>Brakes</li>
+      <li>Steering</li>
+      <li>And more</li>
+    </ul>
+  </div>
+
+  <div class="plan">
+    <h3>Powertrain Coverage</h3>
+    <p>Essential coverage for your vehicle’s core components, including:</p>
+    <ul>
+      <li>Engine</li>
+      <li>Transmission</li>
+      <li>Drive Axle</li>
+      <li>Transfer Case</li>
+    </ul>
+  </div>
+
+  <div class="plan">
+    <h3>Basic Coverage</h3>
+    <p>Fundamental protection for major components such as:</p>
+    <ul>
+      <li>Engine</li>
+      <li>Transmission</li>
+      <li>Drive Axle</li>
+    </ul>
+  </div>
+
+  <div class="plan">
+    <h3>Premium Coverage</h3>
+    <p>Extended protection that includes everything in Comprehensive Coverage plus:</p>
+    <ul>
+      <li>Advanced Electronics</li>
+      <li>Safety Systems</li>
+      <li>Additional Components</li>
+    </ul>
+  </div>
+
+  <p><strong>All Plans Feature:</strong></p>
+  <ul>
+    <li>24/7 Roadside Assistance</li>
+    <li>Nationwide Coverage</li>
+    <li>Affordable Monthly Payments</li>
+    <li>Easy Claims Process</li>
+  </ul>
+
+  <div class="cta">
+    <a href="quote.html">Compare Plans & Get a Quote</a>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 National Auto Protect. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

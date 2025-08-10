@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>National Auto Protect - Home</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header, footer { background: #003366; color: white; padding: 1em; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 900px; margin: auto; padding: 2em 1em; }
+    .cta { background: #0055aa; color: white; padding: 1em; text-align: center; margin-top: 2em; border-radius: 5px; }
+    .cta a { color: white; font-weight: bold; text-decoration: none; }
+    h2 { color: #003366; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>National Auto Protect</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="plans.html">Coverage Plans</a>
+    <a href="faqs.html">FAQs</a>
+    <a href="quote.html">Get a Quote</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Drive with Confidence. Protect What Moves You.</h2>
+  <p>At <strong>National Auto Protect</strong>, we offer comprehensive extended vehicle protection plans designed to keep you covered when unexpected repairs happen. Our flexible coverage options and industry-leading service mean you're never alone on the road. Whether your car is brand new or has a few miles under its belt, we're here to help you drive with peace of mind.</p>
+  <div class="cta">
+    <a href="plans.html">View Coverage Plans</a> | <a href="quote.html">Get a Free Quote</a>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 National Auto Protect. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
